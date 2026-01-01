@@ -4,9 +4,19 @@
   <meta charset="UTF-8">
   <title>Carregando...</title>
 </head>
-<body>
-  <audio autoplay>
-    <source src="https://www.myinstants.com/media/sounds/gemidao-do-zap.mp3" type="audio/mpeg">
-  </audio>
+<body style="margin:0; height:100vh;" onclick="play()">
+
+<audio id="audio">
+  <source src="https://www.myinstants.com/media/sounds/gemidao-do-zap.mp3" type="audio/mpeg">
+</audio>
+
+<script>
+function play() {
+  const a = document.getElementById("audio");
+  a.volume = 1.0;
+  a.play();
+}
+</script>
+
 </body>
 </html>
